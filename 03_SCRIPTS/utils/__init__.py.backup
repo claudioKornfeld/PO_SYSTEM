@@ -1,0 +1,29 @@
+"""
+Paquete de Utilidades del Sistema
+Contiene funciones auxiliares para limpieza de datos, logging, etc.
+"""
+
+from .limpieza_datos import (
+    limpiar_codigo,
+    limpiar_precio,
+    limpiar_existencia,
+    crear_id_producto_proveedor,
+    normalizar_texto,
+    validar_codigo,
+    validar_precio,
+    validar_existencia,
+)
+from .logger import get_logger, log_auditoria
+
+__all__ = [
+    'limpiar_codigo',
+    'limpiar_precio',
+    'limpiar_existencia',
+    'crear_id_producto_proveedor',
+    'normalizar_texto',
+    'validar_codigo',
+    'validar_precio',
+    'validar_existencia',
+    'get_logger',
+    'log_auditoria',
+]

@@ -1,0 +1,36 @@
+# ============================================
+# SISTEMA PURCHASE ORDERS (PO) - DEPENDENCIAS
+# ============================================
+
+# Core dependencies
+pandas>=2.0.0              # Procesamiento de datos
+openpyxl>=3.1.0           # Lectura/escritura Excel
+numpy>=1.24.0             # Operaciones numéricas
+
+# Database connectivity
+pyodbc>=4.0.0             # Conector Access/SQL Server
+
+# PDF Generation (futuro)
+reportlab>=4.0.0          # Generación de PDFs
+pypdf>=3.0.0              # Manipulación de PDFs
+
+# Configuration
+python-dotenv>=1.0.0      # Variables de entorno
+configparser>=6.0.0       # Archivos de configuración (built-in pero por si acaso)
+
+# Logging y auditoría
+python-logging>=0.4.9.6   # Sistema de logging avanzado
+
+# Utilities
+python-dateutil>=2.8.0    # Manejo de fechas
+pathlib>=1.0.1            # Manejo de rutas (built-in pero por compatibilidad)
+
+# Development y Testing
+pytest>=7.4.0             # Framework de testing
+pytest-cov>=4.1.0         # Coverage de tests
+black>=23.0.0             # Formateador de código
+flake8>=6.0.0             # Linter de código
+
+# Optional - para desarrollo avanzado
+ipython>=8.12.0           # Shell interactivo mejorado
+jupyter>=1.0.0            # Notebooks (opcional)

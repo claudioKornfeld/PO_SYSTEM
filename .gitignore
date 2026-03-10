@@ -1,0 +1,157 @@
+# ============================================
+# .gitignore - Sistema Purchase Orders (PO)
+# ============================================
+
+# ========== ARCHIVOS DE DATOS SENSIBLES ==========
+# NO versionar datos reales de la empresa
+01_ENTRADA/**/*.xlsx
+01_ENTRADA/**/*.csv
+!01_ENTRADA/**/.gitkeep
+!01_ENTRADA/**/README.md
+
+# Maestros (contienen datos sensibles)
+**/ProductoProveedor*.xlsx
+**/ProvXArt.csv
+**/exist.csv
+**/precios*.csv
+**/Exportación.csv
+
+# ========== ARCHIVOS GENERADOS ==========
+# Reportes y salidas (se generan automáticamente)
+02_SALIDA/reportes/**/*.xlsx
+02_SALIDA/po_generadas/**/*.pdf
+02_SALIDA/po_generadas/**/*.xlsx
+02_SALIDA/logs_proceso/**/*.log
+
+# ========== LOGS ==========
+# Logs (se generan automáticamente)
+04_LOGS/**/*.log
+04_LOGS/**/*.txt
+!04_LOGS/**/.gitkeep
+
+# ========== BACKUPS ==========
+# Backups (son automáticos y pueden ser muy grandes)
+05_BACKUPS/**/*
+!05_BACKUPS/**/.gitkeep
+!05_BACKUPS/**/README.md
+
+# ========== BASE DE DATOS ==========
+# Archivos Access (contienen datos sensibles)
+08_BASE_DATOS/access_db/**/*.accdb
+08_BASE_DATOS/access_db/**/*.laccdb
+08_BASE_DATOS/access_db/**/*.mdb
+!08_BASE_DATOS/access_db/.gitkeep
+
+# ========== ARCHIVOS TEMPORALES ==========
+# Temporales de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyc
+
+# Temporales de sistema
+*.tmp
+*.temp
+temp/
+tmp/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Entornos virtuales Python
+venv/
+env/
+ENV/
+.venv
+
+# IDE y editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb
+
+# ========== CONFIGURACIÓN SENSIBLE ==========
+# Archivos de configuración con datos sensibles
+# (mantener los .example pero no los reales)
+**/*_secret.ini
+**/*_password.ini
+.env
+.env.local
+
+# ========== TESTING ==========
+# Coverage y testing
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+*.cover
+.hypothesis/
+
+# ========== DOCUMENTACIÓN GENERADA ==========
+# Documentación auto-generada
+docs/_build/
+site/
+
+# ========== ARCHIVOS DE DISTRIBUCIÓN ==========
+# Build y distribución
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ========== MANTENER ESTRUCTURA DE CARPETAS ==========
+# Mantener carpetas vacías con .gitkeep
+!**/.gitkeep
+
+# ========== EXCEPCIONES ==========
+# Archivos que SÍ queremos versionar incluso si están en carpetas excluidas
+
+# Templates y ejemplos
+!07_TEMPLATES/**/*.html
+!07_TEMPLATES/**/*.xlsx
+!07_TEMPLATES/**/*.css
+
+# Scripts de creación de BD
+!08_BASE_DATOS/scripts_sql/*.sql
+
+# Documentación
+!06_DOCUMENTACION/**/*.md
+!06_DOCUMENTACION/**/*.pdf
+
+# Configuración de ejemplo
+!10_CONFIG/**/*.example
+!10_CONFIG/**/*.template
+
+# Tests
+!09_DESARROLLO/testing/**/*.py
+
+# Scripts del proyecto
+!03_SCRIPTS/**/*.py
+
+# Archivos raíz importantes
+!README.md
+!CHANGELOG.md
+!ESTRUCTURA_PROYECTO.md
+!requirements.txt
+!LICENSE

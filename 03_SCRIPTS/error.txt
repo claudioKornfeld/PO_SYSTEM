@@ -1,0 +1,16 @@
+2026-02-12 16:57:51 - Main - INFO - ================================================================================
+2026-02-12 16:57:51 - Main - INFO - {'nombre': 'Purchase Orders System', 'version': '2.0', 'entorno': 'desarrollo'} v2.0
+2026-02-12 16:57:51 - Main - INFO - ================================================================================
+2026-02-12 16:57:51 - Main - INFO - Fecha de proceso: 2026-02-12 16:57:51
+2026-02-12 16:57:51 - Main - INFO - Entorno: desarrollo
+2026-02-12 16:57:51 - Main - INFO - 
+2026-02-12 16:57:51 - Main - INFO - ================================================================================
+2026-02-12 16:57:51 - Main - INFO - CARGANDO ARCHIVOS DE ENTRADA
+2026-02-12 16:57:51 - Main - INFO - ================================================================================
+2026-02-12 16:57:51 - Main - INFO - 
+2026-02-12 16:57:51 - Main - INFO - Cargando ProvXArt.csv...
+2026-02-12 16:57:51 - Main - INFO -   ✓ 4881 registros cargados
+2026-02-12 16:57:51 - Main - INFO -   Procesando datos...
+2026-02-12 16:57:51 - Main - INFO -   ✓ 4797 registros con id_ProductoProveedor válido
+2026-02-12 16:57:51 - Main - INFO - 
+2026-02-12 16:57:51 - Main - ERROR - ❌ Error al cargar datos: 'existencias'
